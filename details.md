@@ -1,46 +1,23 @@
-# Ditto 
+# Ditto
 
-Resilient Edge Device Connectivity.  Servers and Cloud, Optional.  The only mobile database with built-in edge device connectivity and resiliency
+Ditto is an edge sync platform and an offline-first document database. Apps can capture and query data offline and share updates with nearby devices. When they can reach Ditto Server, apps can also sync across sites and exchange data with existing systems on premises or in the cloud.
 
-## Keep mission-critical systems online when it matters most
+## Offline-first applications
 
-Ditto is the only edge-native, mobile database that can consistently support your business anytime, anywhere. Edge-native solutions are built specifically to thrive on mobile and edge devices, without relying solely on cloud-based services.
+The Ditto Edge SDK embeds a document database in the app, so it can read and write data locally even when disconnected. Developers can query the local database with [Ditto Query Language (DQL)](https://docs.ditto.live/dql/dql), observe changes, and use [sync subscriptions](https://docs.ditto.live/sdk/latest/sync/syncing-data) to select which documents to receive. Ditto replicates document deltas, including field-level changes for maps, and uses CRDTs to merge concurrent edits.
 
-- **Build flexible operations** that are both latency-sensitive and resilient without reliance on network hardware, edge servers, or the cloud.
-- **Decentralize your systems** to remove single points of failure that lead to operational bottlenecks.
-- **Drive consistent revenue and customer service** anywhere, regardless of connectivity or bandwidth.
-- **Offline-first mobile database**: Even when your devices are completely offline, they can awlays read, write, and process data.
-- **Cross-platform**: Works on all major platforms.
-- **CRDT-powered conflict resolution**: To resolve concurrency conflicts that appear in decentralized models, as well as enable delta-based sync, Ditto harnesses the power of conflict-free replicated data types (CRDT) technology. 
+## Device-to-device and server sync
 
-## P2P Sync 
+Supported native SDKs discover nearby devices and form a mesh over Bluetooth LE, peer-to-peer Wi-Fi, or LAN, depending on the platform. Apps on that mesh can share updates without internet access or a central server. See the [SDK compatibility guides](https://docs.ditto.live/sdk/latest/compatibility/compatibility) for transport support by platform.
 
-### Automatic Device Discovery and Mesh Networking
+The browser SDK syncs with Ditto Server over WebSockets and keeps local data in memory for the [browser session](https://docs.ditto.live/sdk/latest/install-guides/js#data-storage-model).
 
-Out-of-the-box support for BLE, P2P Wifi, LAN, and more enables real-time sync in disconnected or bandwidth-constrained environments.
+## Connect to existing systems
 
-### Direct Peer-to-Peer Sync
+Ditto Server syncs data across sites and provides authentication, fleet monitoring, and backend integration. Teams can run Ditto Server on their own infrastructure or use the managed [Ditto Cloud Platform](https://docs.ditto.live/cloud/overview). The MongoDB Connector, Kafka-based change data capture, and HTTP Data API connect Ditto data with existing systems.
 
-Out-of-the-box suport for direct peer-to-peer sync between devices, without the need for a central server.
+## Get started
 
-### Opportunistic Cloud Sync 
-
-Anytime internet is available within the mesh, devices sync with your existing cloud systems.
-
-## Core Features
-
-- **Intelligent Rainbow Connection**: Ditto manages multiple P2P and IP-based transports at the same time and optimizes your sync for speed based on available bandwidth.
-- **Opportunistic Cloud Sync**: Opportunistically sync with Ditto Server whenever a device within the mesh has internet.
-- **Bidirectional Cloud Connector**: Bidirectionally sync from Ditto Server to your existing systems.
-- **Cross-Platform Support**: Build and sync across your preferred languages, frameworks, and platforms.
-- **Conflict Resolution with CRDTs**: Simultaneous and offline changes are automatically resolved
-- **Expressive query system**: Find what you need with advanced filters, sorting, transactions.
-- **Reactive Design Patterns**: No more polling code for changes, register queries and get updates in real-time.
-- **Bring your own authentication**: Whether it's JWT, OAuth 2.0 or SAML. Bring your own identity providers.
-
-
-## Learn More 
-- [Ditto Website](https://www.ditto.com)
-- [Ditto Docs](https://docs.ditto.live/sdk/latest/quickstarts/quickstarts-landing)
-- [Ditto GitHub](https://github.com/getditto)
-
+- [SDK quickstarts](https://docs.ditto.live/sdk/latest/quickstarts/quickstarts-landing)
+- [Ditto Edge Sync Platform](https://www.ditto.com/platform/edge-sync)
+- [Ditto on GitHub](https://github.com/getditto)
