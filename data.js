@@ -18,7 +18,7 @@ export const data = LandscapeSchema.make({
 			comment: 'Supported OS versions, architectures, and transports vary by [SDK](https://docs.ditto.live/sdk/latest/compatibility/compatibility).',
 		},
 		LanguageSDK: {
-			data: ['Swift', 'Kotlin', 'Java', 'Dart', 'JavaScript', 'TypeScript', 'C#', 'Rust', 'C++', 'Go', 'Python'],
+			data: ['Swift', 'Kotlin', 'Java', 'Dart', 'JavaScript', 'TypeScript', 'C#', 'Rust', 'C++'],
 			comment: 'JavaScript and TypeScript are supported in browsers, Node.js, and React Native.',
 		},
 		FrameworkIntegrations: {
