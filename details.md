@@ -14,7 +14,7 @@ The browser SDK syncs with Ditto Server over WebSockets and keeps local data in 
 
 ## Connect to existing systems
 
-Ditto Server syncs data across sites and provides authentication, fleet monitoring, and backend integration. Teams can run Ditto Server on their own infrastructure or use the managed [Ditto Cloud Platform](https://docs.ditto.live/cloud/overview). The MongoDB Connector, Kafka-based change data capture, and HTTP Data API connect Ditto data with existing systems. [Ditto Edge Server](https://docs.ditto.live/edge-server/overview), available in preview, can provide a local API at a site and sync with Ditto Server when connectivity is available.
+Ditto Server syncs data across sites and provides authentication, fleet monitoring, and backend integration. Teams can run Ditto Server on their own infrastructure or use the managed [Ditto Cloud Platform](https://docs.ditto.live/cloud/overview). The MongoDB Connector, Kafka-based change data capture, and HTTP Data API connect Ditto data with existing systems.
 
 ## Get started
 
