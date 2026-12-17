@@ -23,7 +23,6 @@ export const data = LandscapeSchema.make({
 		},
 		FrameworkIntegrations: {
 			data: ['React Native', 'Flutter'],
-			comment: 'Ditto ships SDKs for these frameworks. [Ditto Tools](https://docs.ditto.live/home/tools/ditto-developer-tools) offer diagnostic views for SwiftUI, Jetpack Compose, and .NET MAUI.',
 		},
 	},
 	Networking: {
@@ -109,12 +108,6 @@ export const data = LandscapeSchema.make({
 		AuthorizationPermissions: {
 			data: 'Custom',
 			comment: 'App-defined [read and write permissions](https://docs.ditto.live/sdk/latest/security/data-authorization) apply by collection and document ID.',
-		},
-	},
-	DevelopmentWorkflowsDX: {
-		DebuggingTools: {
-			data: ['DevTools', 'Data Inspector', 'Network Inspector'],
-			comment: 'Ditto Tools include the Data Browser and Presence Viewer for inspecting documents, peer connections, and transports.',
 		},
 	},
 })
